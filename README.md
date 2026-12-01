@@ -26,8 +26,20 @@ My app answers three questions:
 To run the code, run the code to have an API assign poster styles to a list of 1000 movies. Using that info there is data analysis leading up to a final model. On the final model, replace the "movie_overview" with a suggested movie plot. Based on that plot, the API will predict the genre and provide suggestions for directors and poster style to optimize gross earnings. The next cell will make a earnings estimate based on the previous data analysis
 
 ## Example output
-Coming soon
+-**User input:** movies_overview = "2 friends go on a crazy adventure to save their dog on another planet"
+-**Output**
+This movie overview seems like it would best fit in the genres of Action, Adventure and Sci-Fi
 
+Based on genre, the best poster style would be massive scale
+
+The shortlist of directors that will most likely make this project successful are:
+Gareth Edwards
+J.J. Abrams
+Anthony Russo
+Steven Spielberg
+Joss Whedon
+
+A Action, Adventure, Sci-Fi movie directed by Gareth Edwards with a massive scale poster would gross around $9,819,480,143.89 
 ## AI Use Disclosure
 - Gemini 3.5 Flash was used to make a preliminary pass through the poster designs to create a description that could be more easily read in the model
 - Gemini 3.5 Flash was also used to debug the section of code where the poster styles are assigned. This is primarily to get around errors caused by the API timing out or running out of tokens
