@@ -9,10 +9,10 @@ My app helps movie executives decide the best poster style for their movie by lo
 
 ## What it does
 My app answers three questions:
-1. **Sub-question 1:** **Customer perspective** Is there a correlation between IMDB scores and earnings?
-2. **Sub-question 2:** **AI Description** Can AI read and give descriptions between different types of posters for easy comparison?
-3. **Sub-question 3:** **Poster performance** Do certain styles of posters correlate to certain earnings thresholds?
-4. **Sub-question 4:** **Project Planning** Can AI suggest the best poster and director to optimize earnings based on a movie description?
+1. **Sub-question 1:** **Customer perspective** - Is there a correlation between IMDB scores and earnings?
+2. **Sub-question 2:** **AI Description** - Can AI read and give descriptions between different types of posters for easy comparison?
+3. **Sub-question 3:** **Poster performance** - Do certain styles of posters correlate to certain earnings thresholds?
+4. **Sub-question 4:** **Project Planning** - Can AI suggest the best poster and director to optimize earnings based on a movie description?
 ## Data
 - The [Movies Dataset](https://www.kaggle.com/datasets/harshitshankhdhar/imdb-dataset-of-top-1000-movies-and-tv-shows)) on Kaggle, collected in 2020. The dataset is shared under public domain by its creator.
 - 2 new columns were created, Poster Image & Poster Description. Gemini 3.5 Flash was used to analyze the posters and give a brief description to make it easier for the API to analyze the posters
